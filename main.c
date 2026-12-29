@@ -13,6 +13,7 @@ int main(void)
     int choice, new_k, code;
 
     setlocale(LC_ALL, "rus");
+    setlocale(LC_NUMERIC, "C");
 
     printf("Программа мониторинга облачной инфраструктуры (вариант 15)\n");
     printf("Выполнила: Иванова Оксана Сергеевна, бОТИ-261\n");
